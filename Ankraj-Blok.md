@@ -1,0 +1,5 @@
+İyi bir ankraj blok kaliteli olmalıdır. En iyi malzemelerle üretilmelidir. 
+
+[Ankraj Blok](https://www.vekkon.com/ankraj-blok/) en yaygın örneklerinden biri tuğla veya beton duvarlar için kullanılmasıdır. Bu durumda, blok genellikle ahşaptan oluşur. Fikir, bloğun duvarın genel tuğlasına veya beton gövdesine entegre edilmesi, böylece tırnaklar veya bir çeşit bağlama aleti nispeten kolaylıkla duvara yapışabilmelidir. Bu yaklaşım ahşap kirişlerin bu tip bir duvara yapışmasını mümkün kılar ve bu tuğla veya beton duvarın bütünlüğünü koruyarak geniş bir destek sağlar. Konutların ve ticari binaların yapımında kullanılan bir strateji olarak, bağlantı bloğunun bu şekilde kullanılması yüzyıllar boyunca yaygınlaşır.
+
+Bir Ankraj Blok, çelik veya alüminyum da dahil olmak üzere diğer malzemelerden oluşabilir. Böyle bir durumda, uygulama genellikle bir takım kaynak gerektirir. Taşıyıcı çubuklar gibi elemanlar, blok ile aynı boyutlara sahip bir boşluğa yerleştirilen ve sıkı bir uyum oluşturan bloğa kaynak yapılır. Bu yaklaşım, istinat duvarlarını güçlendirmek için veya yapının içinde ızgaralı panellerin konumlandırılmasında kullanılabilir.
