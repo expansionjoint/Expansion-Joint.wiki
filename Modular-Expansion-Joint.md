@@ -1,0 +1,4 @@
+VEKKON, genişleme derzleri ve Modular Expansion Joint Türkiye’nin önde gelen üreticileri arasındadır. Şirket grubumuzun ürün yelpazesi, basit standart genleşme derzlerinden bireysel olarak inşa edilen özel genişleme derzlerine kadar geniş bir yelpazeyi kapsamaktadır.
+Köprü Bağlantı Elemanları, genleşme derzleri, köprü bakım ve onarım hizmetleri için bizimle iletişime geçebilirsiniz.
+
+VEKKON Endüstri A.Ş, çok sayıda uygulama için Modular Expansion Joint ve hortumları üretmektedir. Üretim, endüstriyel olarak üretilen standart genleşme derzlerinden, özellikle de bireysel gereksinimleri karşılamak için üretilen genleşme derzlerine kadar uzanır. [Modular Expansion Joint](https://www.vekkon.com/modular-expansion-joint/)
